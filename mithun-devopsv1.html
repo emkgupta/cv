@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Resume of Mithun Gupta, AVP Software Engineer with 12 years of IT experience.">
+  <meta name="description" content="Resume of Mithun Gupta, AVP DevOps Engineer with 12 years of IT experience.">
   <title>Mithun Gupta</title>
   <style>
     :root {
@@ -236,13 +236,44 @@
     }
 
     @media print {
-      @page { margin: 12mm; }
-      body { background: #fff; font-size: 10pt; }
+      @page { size: A4 portrait; margin: 10mm; }
+      body { background: #fff; font-size: 8.2pt; line-height: 1.28; }
       .resume { width: 100%; margin: 0; box-shadow: none; }
-      .hero { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
-      .layout { grid-template-columns: minmax(0, 1fr) 230px; gap: 25px; padding: 25px 0; }
-      aside section { break-inside: avoid; }
-      .job { break-inside: avoid; }
+      .hero {
+        padding: 6mm 8mm 5mm;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+      }
+      .hero h1 { font-size: 28pt; line-height: 1.05; }
+      .headline { margin: 3px 0 9px; font-size: 10.5pt; }
+      .contact { gap: 4px 16px; }
+      .contact svg { width: 12px; height: 12px; }
+      .layout {
+        grid-template-columns: minmax(0, 1fr) 210px;
+        gap: 18px;
+        padding: 10px 0 6px;
+      }
+      section + section { margin-top: 14px; }
+      h2 { margin-bottom: 6px; font-size: 9pt; }
+      h3 { font-size: 10pt; }
+      .summary { margin: 0; }
+      .job + .job { margin-top: 8px; padding-top: 7px; }
+      .job-heading { gap: 10px; }
+      .company { margin: 1px 0 3px; font-size: 8pt; }
+      .date { font-size: 8pt; }
+      .job ul { margin: 3px 0 0; padding-left: 15px; }
+      .job li + li { margin-top: 1px; }
+      aside section { padding: 10px; break-inside: avoid; }
+      aside section + section { margin-top: 10px; }
+      aside h2 { margin-bottom: 7px; }
+      .skill-group + .skill-group { margin-top: 7px; }
+      .skill-group h3 { font-size: 8.5pt; line-height: 1.25; }
+      .skill-group p { margin-top: 2px; font-size: 8.2pt; line-height: 1.28; }
+      .side-list li + li { margin-top: 7px; }
+      .side-list strong { font-size: 9pt; line-height: 1.25; }
+      .side-list span { font-size: 8pt; line-height: 1.25; }
+      .award + .award { margin-top: 7px; }
+      .footer { display: none; }
       a { text-decoration: none; }
     }
   </style>
@@ -251,7 +282,7 @@
   <article class="resume">
     <header class="hero">
       <h1>Mithun Gupta</h1>
-      <p class="headline">AVP Software Engineer</p>
+      <p class="headline">AVP DevOps Engineer</p>
       <ul class="contact">
         <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v14H3z"/><path d="m3 6 9 7 9-7"/></svg><a href="mailto:emkgupta2013@gmail.com">emkgupta2013@gmail.com</a></li>
         <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.8 19.8 0 0 1 11.2 18.8a19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.78.65 2.62a2 2 0 0 1-.45 2.11L8 9.75a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.85.31 1.73.53 2.63.65a2 2 0 0 1 1.97 2.27Z"/></svg><a href="tel:+918510045175">+91 85100 45175</a></li>
@@ -265,7 +296,7 @@
         <section aria-labelledby="profile-title">
           <h2 id="profile-title">Profile</h2>
           <p class="summary">
-            AWS Certified Solutions Architect and Certified Kubernetes Administrator (CKA) with 12+ years of IT experience, including 8+ years in DevOps and Cloud Engineering. Strong expertise in AWS, Kubernetes (EKS), Docker, Terraform, Jenkins, GitLab CI/CD, ArgoCD, and infrastructure automation. Experienced in cloud architecture, CI/CD implementation, container orchestration, GitOps, monitoring, high availability, and cost optimization. Currently working as AVP – DevOps, driving cloud infrastructure, automation, production reliability, and operational excellence.
+            AWS Certified Solutions Architect and Certified Kubernetes Administrator (CKA) with 12+ years of IT experience, including 8+ years in DevOps and Cloud Engineering, and hands-on expertise in Generative and Agentic AI systems. Strong expertise in AWS, Kubernetes (EKS), Docker, Terraform, Jenkins, GitLab CI/CD, ArgoCD, and infrastructure automation, alongside building and deploying production AI agents and RAG pipelines using Amazon Bedrock, Amazon Bedrock AgentCore, Bedrock Knowledge Bases, Bedrock Guardrails, AWS Lambda tools, LangChain, LangGraph, and CrewAI. Experienced in cloud architecture, CI/CD implementation, container orchestration, GitOps, monitoring, high availability, and cost optimization. Currently working as AVP – DevOps, driving cloud infrastructure, automation, production reliability, and operational excellence.
           </p>
         </section>
 
@@ -274,11 +305,15 @@
 
           <article class="job">
             <div class="job-heading">
-              <h3>AVP Software Engineer</h3>
+              <h3>AVP DevOps Engineer</h3>
               <span class="date">Apr 2026 – Current</span>
             </div>
             <p class="company">NatWest Group · Gurgaon</p>
             <ul>
+              <li>Architected and deployed production-grade generative AI and multi-agent applications on Amazon Bedrock AgentCore using LangChain, LangGraph, and CrewAI, supporting stateful, session-isolated workflows at scale.</li>
+              <li>Built reusable AWS Lambda tools and enterprise API integrations with strict function-calling schemas and structured outputs, enabling agents to execute real-time backend operations reliably.</li>
+              <li>Engineered resilient, scalable AI architectures with authentication, asynchronous queues, retry/fallback mechanisms, and graceful degradation to handle model throttling and downstream API failures.</li>
+              <li>Containerized AI services with Docker and automated deployments via CI/CD pipelines with end-to-end observability, token/cost tracking, and fast rollback controls.</li>                                                        
               <li>Automated incident management by integrating Grafana alerts with ServiceNow via AWS SNS and Lambda, leveraging AWS Systems Manager Parameter Store for secure credential management.</li>
               <li>Created CI/CD pipelines using GitLab CI to build and deploy applications in the EKS cluster and enabled SES-based notifications for deployment status.</li>
               <li>Migrated the EKS cluster from version 1.34 to 1.35 to maintain platform compatibility and operational stability.</li>
@@ -472,7 +507,7 @@
       </aside>
     </div>
 
-    <footer class="footer">Mithun Gupta · AVP Software Engineer</footer>
+    <footer class="footer">Mithun Gupta · AVP DevOps Engineer</footer>
   </article>
 </body>
 </html>
